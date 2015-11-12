@@ -87,7 +87,7 @@ class sech
     let id = String()
     let response = String()
     let detail = String()
-    let tag = [String:tag]() //jeweils ein Objekt für Link, Section, Head
+    let tags = [String:tag]() //jeweils ein Objekt für Link, Section, Head
     let filter = [String:filter]()
 
 class tag
