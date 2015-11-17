@@ -83,20 +83,24 @@ Die mediaTypes, provider und licences hingegen ersetzen sich mit zunehmender Pri
 Es entsteht ein Objekt der Klasse sech:
 
 ```swift
-class Sech
-    let id = String()
-    let response = String()
-    let detail = String()
-    let tags = [String:Tag]() //jeweils ein Objekt für Link, Section, Head
-    let filters = [String:Filter]()
+class Sech{
+    var id = String()
+    var response = String() //Tbd
+    var detail = String() //Tbd
+    var tags = [String : Tag]() // String is id (link, section, head) and Tag is Tag-Object
+    var filters = Filter()
+}
 
-class Tag
-    let topic = String()
-    let type = [person, location, organization, misc]
-    let isMainTopic = false
+class Tag {
+    var topic = String()
+    var type = String()
+    var isMainTopic = false
+}
 
-class Filter
-    let mediaType = [image, text, unknown]
-    let provider = [Europeana, KIMPortal, ZBW, Mendeley, Wissenmedia,?]
-    let licence = [restricted, cc, europeana, ?]
+class Filter{
+    var mediaType = String()
+    var provider = String()
+    var licence = String()
+}
+
 ```
